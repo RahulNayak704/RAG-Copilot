@@ -1,0 +1,2 @@
+"""RAG Copilot app package."""
+
